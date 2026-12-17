@@ -1,11 +1,11 @@
 {
   "Path": "github.com/bassosimone/dnsoverhttps",
-  "Version": "v0.0.0-20261113075702-01d4d14cb5ce",
-  "Sum": "h1:xzi2Dc2bynsZKpZClpdpIQzSeMZolKArR3ux+VnSw8s=",
-  "GoModSum": "h1:JZPgaOk7RD3vNGg7+yzUNlA6eA1iKDEOl5Z5RNvHffQ=",
+  "Version": "v0.0.0-20261217125645-a871ae71dc22",
+  "Sum": "h1:F9cZZGQRZ3i/ow9tYqalOvDIFljHgso4kOfZGFKiX2o=",
+  "GoModSum": "h1:L9ni3auvLZoRBGUduoyiNNF+bFlm3rhAQ554D05IZQo=",
   "Origin": {
     "VCS": "git",
     "URL": "https://github.com/bassosimone/dnsoverhttps",
-    "Hash": "01d4d14cb5ceed94ed5abc6dd2a01b73be281795"
+    "Hash": "a871ae71dc22bcace9d60bfe24b6e374eeb99ec6"
   }
 }

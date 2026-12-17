@@ -1,11 +1,11 @@
 {
   "Path": "github.com/bassosimone/minest",
-  "Version": "v0.0.0-20261113075827-f6d6c4c8c4be",
-  "Sum": "h1:CpP7o7+93FZSv4hDluVOXq0zcMs9KFX5sMGK2lbE/x0=",
-  "GoModSum": "h1:/h3QzBqEdIxKZzoK1zZ0VIYROxSZEXPjhl0RebyH2q4=",
+  "Version": "v0.0.0-20261217125835-e28911e188a2",
+  "Sum": "h1:cHtnZdCK4h0JHtTpFyAkdy+UDlSfJ82XvgJHnOWnQnI=",
+  "GoModSum": "h1:/Rq5juUG0aF88Djrmy9nRnNxBYlwqwYBb5ATANztja4=",
   "Origin": {
     "VCS": "git",
     "URL": "https://github.com/bassosimone/minest",
-    "Hash": "f6d6c4c8c4bef2c2a99f14fcfe999599850491c9"
+    "Hash": "e28911e188a2998dc5e8bf5509f7879331f18e4b"
   }
 }

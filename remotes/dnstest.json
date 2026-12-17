@@ -1,11 +1,11 @@
 {
   "Path": "github.com/bassosimone/dnstest",
-  "Version": "v0.0.0-20261113075000-073ffdd0f5a2",
-  "Sum": "h1:pqWXaMVmEkeav3zq4GV+idN3kkIldrqEqdV0N2PTGoQ=",
-  "GoModSum": "h1:Ay6vTJq0uyy+MxdxErdV4xkK89UY5Vn26IoGmTt4Sso=",
+  "Version": "v0.0.0-20261217100422-d7c19232f94e",
+  "Sum": "h1:Vq8VKRsvRR1uR1hEJRmDGIFbM6UEQ3daXDEDV1oV1OE=",
+  "GoModSum": "h1:IBenFnN1QsBQqoYkEBosxOm9lV/OVeq4qCH2T1hLEqI=",
   "Origin": {
     "VCS": "git",
     "URL": "https://github.com/bassosimone/dnstest",
-    "Hash": "073ffdd0f5a2c9bc693f953e9a675df627230687"
+    "Hash": "d7c19232f94e0688398ccdb50ea897bb1f1237f5"
   }
 }

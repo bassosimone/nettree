@@ -3,13 +3,13 @@
 Automatic import of github.com/bassosimone/minest into nettree.
 
 - Upstream module: github.com/bassosimone/minest
-- Version: v0.0.0-20261113075827-f6d6c4c8c4be
-- GitHub tree: https://github.com/bassosimone/minest/tree/f6d6c4c8c4bef2c2a99f14fcfe999599850491c9
-- README.md: https://github.com/bassosimone/minest/blob/f6d6c4c8c4bef2c2a99f14fcfe999599850491c9/README.md
-- GitHub commit: https://github.com/bassosimone/minest/commit/f6d6c4c8c4bef2c2a99f14fcfe999599850491c9
+- Version: v0.0.0-20261217125835-e28911e188a2
+- GitHub tree: https://github.com/bassosimone/minest/tree/e28911e188a2998dc5e8bf5509f7879331f18e4b
+- README.md: https://github.com/bassosimone/minest/blob/e28911e188a2998dc5e8bf5509f7879331f18e4b/README.md
+- GitHub commit: https://github.com/bassosimone/minest/commit/e28911e188a2998dc5e8bf5509f7879331f18e4b
 
 To verify:
 
 ```bash
-go mod download -json github.com/bassosimone/minest@v0.0.0-20261113075827-f6d6c4c8c4be
+go mod download -json github.com/bassosimone/minest@v0.0.0-20261217125835-e28911e188a2
 ```

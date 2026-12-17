@@ -1,11 +1,11 @@
 {
   "Path": "github.com/bassosimone/dnscodec",
-  "Version": "v0.0.0-20261113074346-aae2f8a5889b",
-  "Sum": "h1:ExsKdchqbkwGLqt406/LKysoJTOd7QLUqXTk5axPXrE=",
-  "GoModSum": "h1:oIhYTxr6ZeHATpWP1WPWUqulTOw1AHGKxyROE2s1z/A=",
+  "Version": "v0.0.0-20261217100112-e98b9bdec5d3",
+  "Sum": "h1:YZe0ic510B9J8h+qVL/CijwjVL6a4/DRfs27GFDk89o=",
+  "GoModSum": "h1:39wbrHdL6NSacTfjB4QLORr0uVsETMmJLYvDUsUYpwk=",
   "Origin": {
     "VCS": "git",
     "URL": "https://github.com/bassosimone/dnscodec",
-    "Hash": "aae2f8a5889bcbad531057eca0aa653827b1a62a"
+    "Hash": "e98b9bdec5d3dec06b1d45c3d35998b0670bf4f6"
   }
 }
